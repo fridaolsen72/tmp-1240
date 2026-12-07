@@ -1,0 +1,2 @@
+# Frida
+print('ok')
